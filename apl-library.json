@@ -1,0 +1,20 @@
+{
+  "name": "crawlerdetect",
+  "package": "crawlerdetect",
+  "version": "1.0.0",
+  "title": "مكتبة crawlerdetect — مكتبة crawlerdetect للغة APL للغة APL",
+  "description": "مكتبة crawlerdetect للغة APL. كلمات عربية للغة APL تلف حزمة crawlerdetect.",
+  "entry": "crawlerdetect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crawlerdetect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crawlerdetect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crawlerdetect"
+}
