@@ -3,7 +3,7 @@
  "package": "crawlerdetect",
  "version": "1.0.0",
  "title": "مكتبة crawlerdetect للغة APL",
- "description": "مكتبة crawlerdetect للغة APL. كلمات عربية للغة APL تلف حزمة crawlerdetect.",
+ "description": "كشف الزواحف والبوتات من ترويسة المستخدم بأسماء عربية: المطابقات وقوائمها.",
  "entry": "crawlerdetect_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
